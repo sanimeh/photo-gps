@@ -1,0 +1,50 @@
+name: Problem report
+description: Something in Photo GPS did not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't post coordinates, addresses or screenshots that show where you are.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options: [Photo GPS · Android, Photo GPS · MAUI]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About, for example "Version 0.0.1 · code 1 · 1a2b3c4".
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      description: Shown at the top of the app, for example "Google Pixel 7a · Android 17 · SDK 37".
+    validations:
+      required: true
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: Scenario
+      options:
+        - A · Photo Picker
+        - B · Photo Picker with location access
+        - C · Files app
+        - D · Photo Picker, then add the location
+        - E · App's own camera
+        - F · Phone's camera app
+        - G · Choose image
+        - Settings or Phone setup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
